@@ -6,31 +6,55 @@ This project explores the relationships between environmental conditions, socioe
 
 The project was developed as part of the MSc Data-Driven Design programme at HU University of Applied Sciences Utrecht.
 
+## Dashboard Features
+
+- Interactive analysis of 106 Utrecht neighbourhoods
+- Comparative geospatial maps
+- Interactive choropleth visualizations
+- Statistical correlation analysis
+- Neighbourhood-level health comparisons
+- Interactive scatter plots and performance indicators
+- Visual storytelling for public health data
+- Data-driven insights for the GGD Utrecht public health team
+
 ## Research Objective
 
-To investigate potential relationships between environmental and socioeconomic factors and public health outcomes across Utrecht neighbourhoods.
+To investigate the relationships between environmental conditions, socioeconomic factors, and self-reported public health across 106 neighbourhoods in Utrecht.
 
 The analysis focuses on:
 
-* Air pollution
-* Noise pollution
-* Green spaces
-* Household income
-* Public health indicators
-* Neighbourhood-level differences
+- Air pollution (NO₂ concentration)
+- Green spaces (trees per hectare)
+- Financial difficulties
+- Age demographics
+- Public health indicators
+- Neighbourhood-level differences
 
 ## Technical Skills & Technologies
 
-* Python
-* Pandas
-* Geographic Information Systems (GIS) concepts
-* Geospatial Data Processing
-* GeoJSON
-* Data Cleaning and Preprocessing
-* Multi-source Data Integration
-* Exploratory Data Analysis (EDA)
-* Data Visualization
-* Dashboard Development
+### Programming & Libraries
+- Python
+- Pandas
+- GeoPandas
+- Streamlit
+- Plotly
+
+### Geospatial Data Analysis
+- Geographic Information Systems (GIS)
+- Geospatial Data Processing
+- GeoJSON
+- Spatial Data Visualization
+- Interactive Choropleth Mapping
+- Coordinate Reference Systems (CRS)
+
+### Data Science & Analytics
+- Multi-source Data Integration
+- Data Cleaning and Preprocessing
+- Exploratory Data Analysis (EDA)
+- Statistical Analysis
+- Correlation Analysis
+- Interactive Dashboard Development
+- Data-driven Decision Support
 
 ## Methodology
 
@@ -41,9 +65,28 @@ The analysis focuses on:
 5. Exploratory Data Analysis: Investigating relationships between environmental and public health indicators.
 6. Dashboard Development: Presenting data through visualizations to support data-driven insights.
 
+## Key Findings
+
+The exploratory analysis identified the following correlations with self-reported good health across Utrecht neighbourhoods:
+
+| Indicator | Correlation (r) |
+|---|---:|
+| Financial difficulties | -0.70 |
+| Trees per hectare | -0.39 |
+| NO₂ concentration | +0.12 |
+
+Financial difficulties showed the strongest negative association with self-reported good health among the examined indicators.
+
+These findings represent statistical associations and do not establish causal relationships.
+
 ## Data Sources
 
-The project uses environmental, geographical, socioeconomic, and public health datasets related to Utrecht, including data from the Municipality of Utrecht.
+This project integrates multiple publicly available environmental, socioeconomic, health, and geospatial datasets:
+
+- [RIVM / CBS – Neighbourhood Health Survey (2024)](https://data.overheid.nl/dataset/70128-gezondheid-per-wijk-en-buurt--2012-2016-2020-2022-2024--indeling-2024-)
+- [RIVM – NO₂ Air Pollution Data (2025)](https://data.overheid.nl/en/dataset/65788-stikstofdioxide--no2--grootschalige-concentratiekaarten-nederland--inspire-as-is-dataset-)
+- [Municipality of Utrecht – Tree Register (2020)](https://data.overheid.nl/dataset/utrecht-bomen)
+- [CBS – Neighbourhood Boundaries (2024)](https://www.cbs.nl/nl-nl/dossier/nederland-regionaal/geografische-data/wijk-en-buurtkaart-2024)
 
 ## Repository Structure
 
@@ -53,15 +96,26 @@ The project uses environmental, geographical, socioeconomic, and public health d
 * requirements.txt — Python dependencies
 * README.md — Project documentation
 
-## Installation
+## Installation & Usage
 
-Clone this repository and install the required Python packages:
+Clone the repository:
 
+```bash
 git clone https://github.com/saharshirazi2026/air-health-utrecht.git
-
 cd air-health-utrecht
+```
 
+Install the required dependencies:
+
+```bash
 pip install -r requirements.txt
+```
+
+Launch the interactive Streamlit dashboard:
+
+```bash
+streamlit run dashboard.py
+```
 
 ## Limitations
 
